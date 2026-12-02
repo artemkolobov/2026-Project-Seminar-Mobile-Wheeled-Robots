@@ -1,0 +1,19 @@
+{
+  "experiment": "initial_largeerr_largeparticles",
+  "description": "initial guess, error dx=0.5 m dy=-0.45 m dyaw=1.0 rad, particles 2000..15000",
+  "duration": 150.0,
+  "position_threshold": 0.15,
+  "yaw_threshold": 0.1,
+  "confirm_time": 20.0,
+  "t0_sim_time": 0.64,
+  "samples": 1490,
+  "converged": true,
+  "convergence_time": 15.552000000000001,
+  "confirmed_at": 35.552,
+  "final_position_error": 0.028741296007523596,
+  "final_yaw_error": 0.005847981600735076,
+  "mean_position_error_after_convergence": 0.022848385258662018,
+  "mean_yaw_error_after_convergence": 0.006797006952641196,
+  "min_particles": 2000,
+  "max_particles": 15000
+}

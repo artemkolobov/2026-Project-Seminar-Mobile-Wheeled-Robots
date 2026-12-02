@@ -1,0 +1,19 @@
+{
+  "experiment": "global_smallparticles",
+  "description": "global localization, particles 200..1000",
+  "duration": 150.0,
+  "position_threshold": 0.15,
+  "yaw_threshold": 0.1,
+  "confirm_time": 20.0,
+  "t0_sim_time": 0.64,
+  "samples": 1486,
+  "converged": true,
+  "convergence_time": 11.424000000000001,
+  "confirmed_at": 31.456000000000003,
+  "final_position_error": 0.026175582597498127,
+  "final_yaw_error": 0.00724635818221353,
+  "mean_position_error_after_convergence": 0.023556755682373007,
+  "mean_yaw_error_after_convergence": 0.012695164558533669,
+  "min_particles": 200,
+  "max_particles": 1000
+}
