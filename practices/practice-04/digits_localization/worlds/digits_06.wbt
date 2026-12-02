@@ -1,0 +1,69 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/devices/robotis/protos/RobotisLds01.proto"
+EXTERNPROTO "../protos/TurtleBot3Burger.proto"
+EXTERNPROTO "../protos/DigitZero.proto"
+EXTERNPROTO "../protos/DigitSix.proto"
+
+WorldInfo {
+  title "Practice 04, variant 06: AMCL localization"
+  coordinateSystem "ENU"
+}
+Viewpoint {
+  orientation 0 1 0 1.5707963267948966
+  position 0 0 10
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+
+RectangleArena {
+  translation 0 0 0
+  floorSize 7 7
+  floorTileSize 0.5 0.5
+  wallThickness 0.05
+  wallHeight 0.5
+}
+
+DigitZero {
+  translation 0 0.75 0
+  rotation 0 0 1 -1.5707963267948966
+  name "digit_0"
+}
+DigitSix {
+  translation 0 -0.75 0
+  rotation 0 0 1 -1.5707963267948966
+  name "digit_6"
+}
+
+DEF TURTLEBOT TurtleBot3Burger {
+  translation 2 0 0
+  rotation 0 0 1 1.5707963267948966
+  encoderNoise 0
+  controller "<extern>"
+  controllerArgs [
+    ""
+  ]
+  extensionSlot [
+    Solid {
+      name "imu_link"
+    }
+    GPS {
+    }
+    InertialUnit {
+      name "inertial_unit"
+    }
+    RobotisLds01 {
+    }
+  ]
+}
+
+Robot {
+  name "ground_truth_supervisor"
+  controller "<extern>"
+  supervisor TRUE
+}
