@@ -1,0 +1,72 @@
+{
+  "run_name": "run_4",
+  "params": "initial",
+  "route_file": "/home/user/practices_ws/install/digits_nav2/share/digits_nav2/config/route.yaml",
+  "frame_id": "map",
+  "start": {
+    "x": 1.25,
+    "y": 0.0,
+    "yaw": 1.5707963267948966
+  },
+  "waypoints": [
+    {
+      "x": 1.15,
+      "y": 1.55,
+      "yaw": 3.141592653589793
+    },
+    {
+      "x": -1.15,
+      "y": 1.55,
+      "yaw": -1.5707963267948966
+    },
+    {
+      "x": -1.15,
+      "y": -1.55,
+      "yaw": 0.0
+    },
+    {
+      "x": 1.15,
+      "y": -1.55,
+      "yaw": 1.5707963267948966
+    },
+    {
+      "x": 1.2,
+      "y": -0.45,
+      "yaw": 1.5707963267948966
+    }
+  ],
+  "reach_radius": 0.3,
+  "task_time_limit": 120.0,
+  "t_ready": 2.464,
+  "t_send": 4.48,
+  "t_result": 73.12,
+  "result_status": "SUCCEEDED",
+  "error_code": 0,
+  "error_msg": "",
+  "evaluation": {
+    "reach_times": [
+      8.128,
+      24.352,
+      45.471999999999994,
+      61.408,
+      null
+    ],
+    "reached_count": 4,
+    "reached_all": false,
+    "nav_succeeded": true,
+    "nav_time": 68.64,
+    "time_ok": true,
+    "final_distance": 0.33870488375384245,
+    "final_in_radius": false,
+    "collision_samples": 0,
+    "collision_events": 0,
+    "collision_samples_total": 0,
+    "path_length": 11.706005735336042,
+    "success": false
+  },
+  "runner": {
+    "outcome": "finished",
+    "experiment_exit_code": 1,
+    "wall_duration": 87.1
+  }
+}

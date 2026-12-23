@@ -1,0 +1,220 @@
+{
+  "runs": [
+    {
+      "run_name": "run_1",
+      "params": "tuned",
+      "result_status": "SUCCEEDED",
+      "error_code": 0,
+      "nav_time": 66.976,
+      "success": true,
+      "reached_count": 5,
+      "reach_times": [
+        8.0,
+        22.816,
+        42.304,
+        57.024,
+        64.512
+      ],
+      "final_distance": 0.11513145513028167,
+      "collision_samples": 0,
+      "collision_events": 0,
+      "path_length": 11.228103058287969,
+      "min_clearance": 0.4280960635092983,
+      "max_vx": 0.17999999999999994,
+      "max_wz": 0.9639453124999948,
+      "amcl_err_mean": 0.021129147146541016,
+      "amcl_err_max": 0.05369489878203922
+    },
+    {
+      "run_name": "run_2",
+      "params": "tuned",
+      "result_status": "SUCCEEDED",
+      "error_code": 0,
+      "nav_time": 66.912,
+      "success": true,
+      "reached_count": 5,
+      "reach_times": [
+        8.064,
+        22.976,
+        42.56,
+        57.408,
+        64.832
+      ],
+      "final_distance": 0.13268920867348574,
+      "collision_samples": 0,
+      "collision_events": 0,
+      "path_length": 11.190566466812825,
+      "min_clearance": 0.4291382034269489,
+      "max_vx": 0.17999999999999994,
+      "max_wz": 0.8388359374999972,
+      "amcl_err_mean": 0.022105305491385153,
+      "amcl_err_max": 0.0656866302760292
+    },
+    {
+      "run_name": "run_3",
+      "params": "tuned",
+      "result_status": "SUCCEEDED",
+      "error_code": 0,
+      "nav_time": 67.03999999999999,
+      "success": true,
+      "reached_count": 5,
+      "reach_times": [
+        8.0,
+        22.816,
+        42.368,
+        57.184,
+        64.63999999999999
+      ],
+      "final_distance": 0.13252167474306484,
+      "collision_samples": 0,
+      "collision_events": 0,
+      "path_length": 11.216934817439286,
+      "min_clearance": 0.42838197286272583,
+      "max_vx": 0.17999999999999994,
+      "max_wz": 0.8351562499999694,
+      "amcl_err_mean": 0.022140993556427385,
+      "amcl_err_max": 0.06699383270087848
+    },
+    {
+      "run_name": "run_4",
+      "params": "tuned",
+      "result_status": "SUCCEEDED",
+      "error_code": 0,
+      "nav_time": 66.816,
+      "success": true,
+      "reached_count": 5,
+      "reach_times": [
+        8.0,
+        22.848,
+        42.336,
+        57.152,
+        64.672
+      ],
+      "final_distance": 0.11786556030397789,
+      "collision_samples": 0,
+      "collision_events": 0,
+      "path_length": 11.212438999313617,
+      "min_clearance": 0.42838197286271396,
+      "max_vx": 0.17999999999999994,
+      "max_wz": 0.8093984374999968,
+      "amcl_err_mean": 0.023869606080322316,
+      "amcl_err_max": 0.052797630116386086
+    },
+    {
+      "run_name": "run_5",
+      "params": "tuned",
+      "result_status": "SUCCEEDED",
+      "error_code": 0,
+      "nav_time": 66.848,
+      "success": true,
+      "reached_count": 5,
+      "reach_times": [
+        7.999999999999999,
+        22.88,
+        42.528,
+        57.28,
+        64.864
+      ],
+      "final_distance": 0.13200415049123862,
+      "collision_samples": 0,
+      "collision_events": 0,
+      "path_length": 11.22243119233358,
+      "min_clearance": 0.4292130845812174,
+      "max_vx": 0.17999999999999994,
+      "max_wz": 0.8204375000000006,
+      "amcl_err_mean": 0.02122253331630492,
+      "amcl_err_max": 0.06125502846233423
+    }
+  ],
+  "waypoints": [
+    {
+      "x": 1.15,
+      "y": 1.55,
+      "digit_distance": 0.42426406871192796,
+      "ok": true
+    },
+    {
+      "x": -1.15,
+      "y": 1.55,
+      "digit_distance": 0.42426406871192857,
+      "ok": true
+    },
+    {
+      "x": -1.15,
+      "y": -1.55,
+      "digit_distance": 0.4242640687119289,
+      "ok": true
+    },
+    {
+      "x": 1.15,
+      "y": -1.55,
+      "digit_distance": 0.4242640687119283,
+      "ok": true
+    },
+    {
+      "x": 1.2,
+      "y": -0.45,
+      "digit_distance": 0.3499999999999993,
+      "ok": true
+    }
+  ],
+  "start": {
+    "x": 1.25,
+    "y": 0.0,
+    "yaw": 1.5707963267948966,
+    "digit_distance": 0.47169905660282957
+  },
+  "mean_reach_times": [
+    {
+      "index": 1,
+      "mean": 8.0128,
+      "std": 0.02560000000000011,
+      "min": 7.999999999999999,
+      "max": 8.064,
+      "count": 5
+    },
+    {
+      "index": 2,
+      "mean": 22.8672,
+      "std": 0.05935115837117255,
+      "min": 22.816,
+      "max": 22.976,
+      "count": 5
+    },
+    {
+      "index": 3,
+      "mean": 42.4192,
+      "std": 0.10438084115392049,
+      "min": 42.304,
+      "max": 42.56,
+      "count": 5
+    },
+    {
+      "index": 4,
+      "mean": 57.2096,
+      "std": 0.12863840795034764,
+      "min": 57.024,
+      "max": 57.408,
+      "count": 5
+    },
+    {
+      "index": 5,
+      "mean": 64.704,
+      "std": 0.12959012308042733,
+      "min": 64.512,
+      "max": 64.864,
+      "count": 5
+    }
+  ],
+  "mean_nav_time": {
+    "mean": 66.9184,
+    "std": 0.08195999023913743,
+    "min": 66.816,
+    "max": 67.03999999999999,
+    "count": 5
+  },
+  "reach_radius": 0.3,
+  "task_time_limit": 120.0,
+  "success_count": 5,
+  "total": 5
+}
