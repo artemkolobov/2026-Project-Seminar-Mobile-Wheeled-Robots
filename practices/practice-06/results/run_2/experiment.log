@@ -1,0 +1,5 @@
+[INFO] [1797521789.097900703] [nav_experiment]: waiting for the system: {'gt': True, 'amcl': False, 'action': True}
+[INFO] [1797521790.785725871] [nav_experiment]: system ready at t=2.46
+[INFO] [1797521792.814579080] [nav_experiment]: sending NavigateThroughPoses with 5 poses at t=4.48
+[INFO] [1797521860.575779862] [nav_experiment]: result SUCCEEDED at t=71.39, task time 66.91 s, error_code=0 
+[INFO] [1797521861.613317154] [nav_experiment]: run_2: SUCCESS status=SUCCEEDED reach times [8.1, 23.0, 42.6, 57.4, 64.8] collisions=0 -> /home/user/practices_ws/src/practice-06/results/run_2
