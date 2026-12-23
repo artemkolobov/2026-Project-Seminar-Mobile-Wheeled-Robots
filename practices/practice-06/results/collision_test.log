@@ -1,0 +1,16 @@
+$ ros2 launch digits_nav2 digits_nav2.launch.py use_rviz:=false
+$ python3 $(ros2 pkg prefix --share digits_nav2)/scripts/collision_test.py
+start pose (1.250000000520593, 4.954359214548454e-10, 1.5707963716131246), collisions before test 0
+forward 0.95: pose (1.25, 0.97, 1.57), collision messages 0
+turn_to 3.14: pose (1.25, 0.97, 3.12), collision messages 0
+forward 0.60: pose (0.88, 0.98, -3.14), collision messages 2
+  first contact at (0.849, 0.930, 0.151)
+backward 0.30: pose (1.19, 0.98, -3.14), collision messages 0
+turn_to 1.57: pose (1.19, 0.98, 1.59), collision messages 0
+forward 3.00: pose (1.14, 3.47, 1.57), collision messages 6
+  first contact at (1.101, 3.500, 0.164)
+total collision messages 8
+
+supervisor log (launch):
+[ground_truth]: COLLISION #1: TurtleBot3Burger at (0.849, 0.930, 0.151)
+[ground_truth]: COLLISION #2: LDS-01 at (1.101, 3.500, 0.164)
